@@ -1,0 +1,7 @@
+segment,customers,bought_next_90_days,pct_bought
+Loyal,1153,926,80.3
+Regular,525,274,52.2
+New,214,106,49.5
+At risk,1659,717,43.2
+One-time,751,162,21.6
+Lost,954,104,10.9

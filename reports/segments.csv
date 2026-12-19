@@ -1,0 +1,7 @@
+segment,customers,pct_of_customers,net_revenue,pct_of_revenue,median_recency_days,median_orders
+Loyal,1611,27.5,12230854.52,74.8,20.0,10.0
+At risk,1011,17.3,1806822.97,11.0,186.0,4.0
+Lost,1591,27.2,1173926.86,7.2,468.0,1.0
+Regular,907,15.5,886038.8,5.4,31.0,3.0
+New,367,6.3,135365.25,0.8,45.0,1.0
+One-time,365,6.2,126990.42,0.8,241.0,1.0
